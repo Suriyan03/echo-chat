@@ -222,7 +222,7 @@ export function ChatArea({ currentUserId, currentUserName, conversationId, onBac
             value={input}
             onChange={handleInputChange}
             onKeyDown={handleKeyDown}
-            placeholder={`Message ${otherUser?.name ?? "..."}  (Enter to send)`}
+            placeholder={`Say something ${otherUser?.name ?? "..."}  (Enter to send)`}
             rows={1}
             className="flex-1 px-5 py-3.5 rounded-2xl text-base outline-none resize-none transition-all"
             style={{
